@@ -27,7 +27,7 @@ Satiră corporatistă pe sistemul de taxare românesc: un landing page ultra-pro
 
 ## Deploy live
 
-**[https://leafy-gingersnap-517dc2.netlify.app/](https://leafy-gingersnap-517dc2.netlify.app/)**
+**[https://cosmic-peony-ba2130.netlify.app/](https://cosmic-peony-ba2130.netlify.app/)**
 
 ---
 
